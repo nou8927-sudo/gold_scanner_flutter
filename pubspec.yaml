@@ -1,0 +1,22 @@
+name: gold_scanner_flutter
+description: A simple gold scanner app with bluetooth, chart, and map.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^1.6.0
+  fl_chart: ^0.62.0
+  google_maps_flutter: ^2.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
